@@ -45,6 +45,8 @@ jobs:
           wget -q https://services.gradle.org/distributions/gradle-7.6.1-bin.zip -O /tmp/gradle.zip
           unzip -q /tmp/gradle.zip -d /tmp
           test -f build.gradle || { echo "build.gradle não encontrado na raiz"; exit 1; }
+          java -version
+          /tmp/gradle-7.6.1/bin/gradle --version
           /tmp/gradle-7.6.1/bin/gradle build --no-daemon --stacktrace
 
       - uses: actions/upload-artifact@v6
