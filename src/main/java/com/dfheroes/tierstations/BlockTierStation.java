@@ -20,7 +20,7 @@ public class BlockTierStation extends Block {
         this.tier = tier;
         String name = "tier" + tier + "_fabricator";
         setRegistryName(new ResourceLocation(DFHeroesTierStations.MODID, name));
-        setUnlocalizedName(DFHeroesTierStations.MODID + "." + name);
+        setTranslationKey(DFHeroesTierStations.MODID + "." + name);
         setCreativeTab(CreativeTabs.MISC);
         setHardness(3.5F + (tier * 0.6F));
         setResistance(8.0F + (tier * 2.0F));
