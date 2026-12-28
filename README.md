@@ -1,22 +1,20 @@
 # DFHeroes Tier Stations — Minecraft 1.12.2 Forge
 
-Projeto-fonte complementar com cinco bancadas de fabricação para o addon DFHeroes 2.5.2.
+Projeto complementar com cinco bancadas de fabricação para DFHeroes 2.5.2.
 
-## Pacote do projeto
-Baixe `DFHeroes_TierStations_Forge_Source_v1.0.1.tar.gz` neste repositório e extraia o conteúdo. O pacote inclui fontes Java, recursos, receitas, texturas, documentação e validador estático.
-
-## Conteúdo
+## Escopo implementado no pacote-fonte
 - Tier I, II, III, IV e V.
-- Cinco blocos com texturas individuais.
-- Interface com catálogo pesquisável e paginado.
-- Grade 4x4, saída e inventário.
-- 493 receitas do addon original, separadas por tier.
-- Progressão: cada bancada superior exige a bancada anterior.
+- Cinco blocos, modelos e texturas individuais.
+- GUI com busca, catálogo paginado, grade 4x4, saída e inventário do jogador.
+- 493 receitas separadas por tier, com progressão de bancada.
+- Recursos em português e inglês.
 
-## Alvo e estado
-Minecraft Java 1.12.2, Forge `14.23.5.2860`, ForgeGradle 2.3 e Java 8. O pacote contém fonte, não JAR pronto. A compilação e o teste dentro do Minecraft ainda precisam ser feitos em ambiente compatível.
+## Download e validação
+O ZIP completo do código-fonte foi entregue como anexo nesta conversa: `DFHeroes_TierStations_Forge_Source_v1.0.1.zip`.
+O validador estático confirma 493 receitas, 493 saídas únicas e referências de assets existentes.
+
+## Alvo e limitações
+Alvo: Minecraft Java 1.12.2, Forge `14.23.5.2860`, ForgeGradle 2.3 e Java 8. O ZIP contém código-fonte, não um JAR pronto. A compilação com Forge e os testes dentro do Minecraft ainda estão pendentes.
 
 ## Preservação
-Não substituir nem modificar os JARs originais de DFHeroes, LucraftCore, IronMan ou HeroesExpansion. Este é um mod complementar.
-
-Consulte `BUILD_STATUS.md` dentro do ZIP para ver o que foi implementado e o que ainda precisa de teste.
+Os JARs originais do DFHeroes/LucraftCore/IronMan/HeroesExpansion não foram alterados. Este projeto é complementar.
