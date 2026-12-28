@@ -47,7 +47,22 @@ jobs:
           test -f build.gradle || { echo "build.gradle não encontrado na raiz"; exit 1; }
           java -version
           /tmp/gradle-7.6.1/bin/gradle --version
-          /tmp/gradle-7.6.1/bin/gradle build --no-daemon --stacktrace
+          set -o pipefail
+          set +e
+          /tmp/gradle-7.6.1/bin/gradle build --no-daemon --stacktrace --info 2>&1 | tee gradle-build.log
+          status=${PIPESTATUS[0]}
+          echo "$status" > gradle-exit-code.txt
+          exit "$status"
+
+      - name: Salvar log do Gradle (inclusive em caso de falha)
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: gradle-log
+          path: |
+            gradle-build.log
+            gradle-exit-code.txt
+          if-no-files-found: ignore
 
       - uses: actions/upload-artifact@v6
         with:
