@@ -3,7 +3,7 @@
 Projeto-fonte complementar com cinco bancadas de fabricação para o addon DFHeroes 2.5.2.
 
 ## Pacote do projeto
-Baixe `DFHeroes_TierStations_Forge_Source_v1.0.1.zip` neste repositório e extraia o conteúdo. O pacote inclui fontes Java, recursos, receitas, texturas, documentação e validador estático.
+Baixe `DFHeroes_TierStations_Forge_Source_v1.0.1.tar.gz` neste repositório e extraia o conteúdo. O pacote inclui fontes Java, recursos, receitas, texturas, documentação e validador estático.
 
 ## Conteúdo
 - Tier I, II, III, IV e V.
