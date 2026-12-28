@@ -42,14 +42,10 @@ jobs:
 
       - name: Compilar
         run: |
-          wget -q https://services.gradle.org/distributions/gradle-4.9-bin.zip -O /tmp/gradle.zip
+          wget -q https://services.gradle.org/distributions/gradle-7.6.1-bin.zip -O /tmp/gradle.zip
           unzip -q /tmp/gradle.zip -d /tmp
-          BASE=.
-          if [ -d src_zip ]; then BASE=src_zip; fi
-          ARQ=$(find "$BASE" -name build.gradle -print -quit)
-          if [ -z "$ARQ" ]; then echo "build.gradle não encontrado"; exit 1; fi
-          cd "$(dirname "$ARQ")"
-          /tmp/gradle-4.9/bin/gradle setupCiWorkspace build --no-daemon --stacktrace
+          test -f build.gradle || { echo "build.gradle não encontrado na raiz"; exit 1; }
+          /tmp/gradle-7.6.1/bin/gradle build --no-daemon --stacktrace
 
       - uses: actions/upload-artifact@v6
         with:
