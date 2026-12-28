@@ -1,0 +1,3992 @@
+{
+  "format": "dfheroestiers_station_recipes_v1",
+  "tier": 3,
+  "recipes": [
+    {
+      "source": "im_aegis_boots",
+      "output": "dfheroes:im_aegis_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_aegis_chest",
+      "output": "dfheroes:im_aegis_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_aegis_helmet",
+      "output": "dfheroes:im_aegis_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_aegis_legs",
+      "output": "dfheroes:im_aegis_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_eclipse_boots",
+      "output": "dfheroes:im_eclipse_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_eclipse_chest",
+      "output": "dfheroes:im_eclipse_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_eclipse_helmet",
+      "output": "dfheroes:im_eclipse_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_eclipse_legs",
+      "output": "dfheroes:im_eclipse_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_19_boots",
+      "output": "dfheroes:im_mark_19_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_19_chest",
+      "output": "dfheroes:im_mark_19_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_19_helmet",
+      "output": "dfheroes:im_mark_19_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_19_legs",
+      "output": "dfheroes:im_mark_19_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_20_boots",
+      "output": "dfheroes:im_mark_20_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_20_chest",
+      "output": "dfheroes:im_mark_20_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_20_helmet",
+      "output": "dfheroes:im_mark_20_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_20_legs",
+      "output": "dfheroes:im_mark_20_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_21_boots",
+      "output": "dfheroes:im_mark_21_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_21_chest",
+      "output": "dfheroes:im_mark_21_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_21_helmet",
+      "output": "dfheroes:im_mark_21_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_21_legs",
+      "output": "dfheroes:im_mark_21_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_22_boots",
+      "output": "dfheroes:im_mark_22_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_22_chest",
+      "output": "dfheroes:im_mark_22_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_22_helmet",
+      "output": "dfheroes:im_mark_22_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_22_legs",
+      "output": "dfheroes:im_mark_22_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_23_boots",
+      "output": "dfheroes:im_mark_23_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_23_chest",
+      "output": "dfheroes:im_mark_23_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_23_helmet",
+      "output": "dfheroes:im_mark_23_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_23_legs",
+      "output": "dfheroes:im_mark_23_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_24_boots",
+      "output": "dfheroes:im_mark_24_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_24_chest",
+      "output": "dfheroes:im_mark_24_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_24_helmet",
+      "output": "dfheroes:im_mark_24_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_24_legs",
+      "output": "dfheroes:im_mark_24_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_25_boots",
+      "output": "dfheroes:im_mark_25_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_25_chest",
+      "output": "dfheroes:im_mark_25_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_25_helmet",
+      "output": "dfheroes:im_mark_25_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_25_legs",
+      "output": "dfheroes:im_mark_25_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_26_boots",
+      "output": "dfheroes:im_mark_26_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_26_chest",
+      "output": "dfheroes:im_mark_26_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_26_helmet",
+      "output": "dfheroes:im_mark_26_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_26_legs",
+      "output": "dfheroes:im_mark_26_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_27_boots",
+      "output": "dfheroes:im_mark_27_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_27_chest",
+      "output": "dfheroes:im_mark_27_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_27_helmet",
+      "output": "dfheroes:im_mark_27_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_27_legs",
+      "output": "dfheroes:im_mark_27_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_28_boots",
+      "output": "dfheroes:im_mark_28_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_28_chest",
+      "output": "dfheroes:im_mark_28_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_28_helmet",
+      "output": "dfheroes:im_mark_28_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_28_legs",
+      "output": "dfheroes:im_mark_28_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_29_boots",
+      "output": "dfheroes:im_mark_29_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_29_chest",
+      "output": "dfheroes:im_mark_29_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_29_helmet",
+      "output": "dfheroes:im_mark_29_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_29_legs",
+      "output": "dfheroes:im_mark_29_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_31_boots",
+      "output": "dfheroes:im_mark_31_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_31_chest",
+      "output": "dfheroes:im_mark_31_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_31_helmet",
+      "output": "dfheroes:im_mark_31_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_31_legs",
+      "output": "dfheroes:im_mark_31_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_32_boots",
+      "output": "dfheroes:im_mark_32_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_32_chest",
+      "output": "dfheroes:im_mark_32_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_32_helmet",
+      "output": "dfheroes:im_mark_32_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_32_legs",
+      "output": "dfheroes:im_mark_32_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_33_boots",
+      "output": "dfheroes:im_mark_33_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_33_chest",
+      "output": "dfheroes:im_mark_33_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_33_helmet",
+      "output": "dfheroes:im_mark_33_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_33_legs",
+      "output": "dfheroes:im_mark_33_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_34_boots",
+      "output": "dfheroes:im_mark_34_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_34_chest",
+      "output": "dfheroes:im_mark_34_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_34_helmet",
+      "output": "dfheroes:im_mark_34_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_34_legs",
+      "output": "dfheroes:im_mark_34_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_35_boots",
+      "output": "dfheroes:im_mark_35_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_35_chest",
+      "output": "dfheroes:im_mark_35_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_35_helmet",
+      "output": "dfheroes:im_mark_35_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_35_legs",
+      "output": "dfheroes:im_mark_35_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_36_boots",
+      "output": "dfheroes:im_mark_36_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_36_chest",
+      "output": "dfheroes:im_mark_36_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_36_helmet",
+      "output": "dfheroes:im_mark_36_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_36_legs",
+      "output": "dfheroes:im_mark_36_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_37_boots",
+      "output": "dfheroes:im_mark_37_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_37_chest",
+      "output": "dfheroes:im_mark_37_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_37_helmet",
+      "output": "dfheroes:im_mark_37_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_37_legs",
+      "output": "dfheroes:im_mark_37_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_39_boots",
+      "output": "dfheroes:im_mark_39_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_39_chest",
+      "output": "dfheroes:im_mark_39_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_39_helmet",
+      "output": "dfheroes:im_mark_39_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_39_legs",
+      "output": "dfheroes:im_mark_39_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_41_boots",
+      "output": "dfheroes:im_mark_41_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_41_chest",
+      "output": "dfheroes:im_mark_41_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_41_helmet",
+      "output": "dfheroes:im_mark_41_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_41_legs",
+      "output": "dfheroes:im_mark_41_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_42_boots",
+      "output": "dfheroes:im_mark_42_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_42_chest",
+      "output": "dfheroes:im_mark_42_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_42_helmet",
+      "output": "dfheroes:im_mark_42_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_42_legs",
+      "output": "dfheroes:im_mark_42_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_43_boots",
+      "output": "dfheroes:im_mark_43_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_43_chest",
+      "output": "dfheroes:im_mark_43_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_43_helmet",
+      "output": "dfheroes:im_mark_43_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_43_legs",
+      "output": "dfheroes:im_mark_43_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_45_boots",
+      "output": "dfheroes:im_mark_45_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_45_chest",
+      "output": "dfheroes:im_mark_45_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_45_helmet",
+      "output": "dfheroes:im_mark_45_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_45_legs",
+      "output": "dfheroes:im_mark_45_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_mark_48_boots",
+      "output": "dfheroes:im_mark_48_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_48_chest",
+      "output": "dfheroes:im_mark_48_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_48_helmet",
+      "output": "dfheroes:im_mark_48_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_48_legs",
+      "output": "dfheroes:im_mark_48_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_nano_boots",
+      "output": "dfheroes:im_nano_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_nano_chest",
+      "output": "dfheroes:im_nano_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_nano_helmet",
+      "output": "dfheroes:im_nano_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_nano_legs",
+      "output": "dfheroes:im_nano_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_nova_boots",
+      "output": "dfheroes:im_nova_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_nova_chest",
+      "output": "dfheroes:im_nova_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_nova_helmet",
+      "output": "dfheroes:im_nova_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_nova_legs",
+      "output": "dfheroes:im_nova_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_vanguard_boots",
+      "output": "dfheroes:im_vanguard_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_vanguard_chest",
+      "output": "dfheroes:im_vanguard_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_vanguard_helmet",
+      "output": "dfheroes:im_vanguard_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_vanguard_legs",
+      "output": "dfheroes:im_vanguard_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_18_boots",
+      "output": "dfheroes:im_war_machine_mark_18_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_18_chest",
+      "output": "dfheroes:im_war_machine_mark_18_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_18_helmet",
+      "output": "dfheroes:im_war_machine_mark_18_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_18_legs",
+      "output": "dfheroes:im_war_machine_mark_18_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_19_boots",
+      "output": "dfheroes:im_war_machine_mark_19_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_19_chest",
+      "output": "dfheroes:im_war_machine_mark_19_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_19_helmet",
+      "output": "dfheroes:im_war_machine_mark_19_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_19_legs",
+      "output": "dfheroes:im_war_machine_mark_19_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_20_boots",
+      "output": "dfheroes:im_war_machine_mark_20_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_20_chest",
+      "output": "dfheroes:im_war_machine_mark_20_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_20_helmet",
+      "output": "dfheroes:im_war_machine_mark_20_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_20_legs",
+      "output": "dfheroes:im_war_machine_mark_20_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_9_boots",
+      "output": "dfheroes:im_war_machine_mark_9_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_9_chest",
+      "output": "dfheroes:im_war_machine_mark_9_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_9_helmet",
+      "output": "dfheroes:im_war_machine_mark_9_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_9_legs",
+      "output": "dfheroes:im_war_machine_mark_9_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_52_boots",
+      "output": "dfheroes:tier3_batman_52_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_52_chest",
+      "output": "dfheroes:tier3_batman_52_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_52_helmet",
+      "output": "dfheroes:tier3_batman_52_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_52_legs",
+      "output": "dfheroes:tier3_batman_52_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_arkham_boots",
+      "output": "dfheroes:tier3_batman_arkham_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_arkham_chest",
+      "output": "dfheroes:tier3_batman_arkham_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_arkham_helmet",
+      "output": "dfheroes:tier3_batman_arkham_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_arkham_legs",
+      "output": "dfheroes:tier3_batman_arkham_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_lego_boots",
+      "output": "dfheroes:tier3_batman_lego_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_lego_chest",
+      "output": "dfheroes:tier3_batman_lego_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_lego_helmet",
+      "output": "dfheroes:tier3_batman_lego_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_batman_lego_legs",
+      "output": "dfheroes:tier3_batman_lego_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_black_panther_mcu_boots",
+      "output": "dfheroes:tier3_black_panther_mcu_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_black_panther_mcu_chest",
+      "output": "dfheroes:tier3_black_panther_mcu_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_black_panther_mcu_helmet",
+      "output": "dfheroes:tier3_black_panther_mcu_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_black_panther_mcu_legs",
+      "output": "dfheroes:tier3_black_panther_mcu_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_flash_jl_boots",
+      "output": "dfheroes:tier3_flash_jl_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_flash_jl_chest",
+      "output": "dfheroes:tier3_flash_jl_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_flash_jl_helmet",
+      "output": "dfheroes:tier3_flash_jl_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_flash_jl_legs",
+      "output": "dfheroes:tier3_flash_jl_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_iron_spider_mcu_suit",
+      "output": "dfheroes:tier3_iron_spider_mcu_suit",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_3_boots",
+      "output": "dfheroes:tier3_mark_3_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_3_chest",
+      "output": "dfheroes:tier3_mark_3_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_3_helmet",
+      "output": "dfheroes:tier3_mark_3_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_3_legs",
+      "output": "dfheroes:tier3_mark_3_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_5_boots",
+      "output": "dfheroes:tier3_mark_5_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_5_chest",
+      "output": "dfheroes:tier3_mark_5_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_5_helmet",
+      "output": "dfheroes:tier3_mark_5_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_mark_5_legs",
+      "output": "dfheroes:tier3_mark_5_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_mystery_custom_boots",
+      "output": "dfheroes:tier3_mystery_custom_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_mystery_custom_chest",
+      "output": "dfheroes:tier3_mystery_custom_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_mystery_custom_helmet",
+      "output": "dfheroes:tier3_mystery_custom_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_mystery_custom_legs",
+      "output": "dfheroes:tier3_mystery_custom_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_nomad_boots",
+      "output": "dfheroes:tier3_nomad_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_nomad_chest",
+      "output": "dfheroes:tier3_nomad_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_nomad_legs",
+      "output": "dfheroes:tier3_nomad_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "source": "tier3_samus_suit",
+      "output": "dfheroes:tier3_samus_suit",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_savitar_boots",
+      "output": "dfheroes:tier3_savitar_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_savitar_chest",
+      "output": "dfheroes:tier3_savitar_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:emerald_block",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier3_savitar_helmet",
+      "output": "dfheroes:tier3_savitar_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:ender_pearl",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier3_savitar_legs",
+      "output": "dfheroes:tier3_savitar_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 6
+        }
+      ]
+    }
+  ]
+}

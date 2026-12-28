@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AVA",
+    "MCM",
+    "NPN"
+  ],
+  "key": {
+    "A": {
+      "item": "lucraftcore:advanced_circuit"
+    },
+    "V": {
+      "item": "lucraftcore:ingot_vibranium"
+    },
+    "M": {
+      "item": "lucraftcore:mv_capacitor"
+    },
+    "C": {
+      "item": "dfheroestiers:tier2_fabricator"
+    },
+    "N": {
+      "item": "lucraftcore:plate_vibranium"
+    },
+    "P": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "dfheroestiers:tier3_fabricator"
+  }
+}

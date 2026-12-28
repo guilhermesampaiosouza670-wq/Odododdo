@@ -1,0 +1,804 @@
+{
+  "format": "dfheroestiers_station_recipes_v1",
+  "tier": 5,
+  "recipes": [
+    {
+      "source": "im_mark_85_joias_suit",
+      "output": "dfheroes:im_mark_85_joias_suit",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 10
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "infinity:power_stone",
+          "amount": 1
+        },
+        {
+          "item": "infinity:space_stone",
+          "amount": 1
+        },
+        {
+          "item": "infinity:reality_stone",
+          "amount": 1
+        },
+        {
+          "item": "infinity:soul_stone",
+          "amount": 1
+        },
+        {
+          "item": "infinity:time_stone",
+          "amount": 1
+        },
+        {
+          "item": "infinity:mind_stone",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "omega_symbiote_boots",
+      "output": "dfheroes:omega_symbiote_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "omega_symbiote_chest",
+      "output": "dfheroes:omega_symbiote_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 5
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "omega_symbiote_helmet",
+      "output": "dfheroes:omega_symbiote_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_vibranium",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:ghast_tear",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "omega_symbiote_legs",
+      "output": "dfheroes:omega_symbiote_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:ghast_tear",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_black_boots",
+      "output": "dfheroes:tier5_superman_black_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_black_chest",
+      "output": "dfheroes:tier5_superman_black_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 10
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_black_dceu_boots",
+      "output": "dfheroes:tier5_superman_black_dceu_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_black_dceu_chest",
+      "output": "dfheroes:tier5_superman_black_dceu_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 10
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_black_dceu_legs",
+      "output": "dfheroes:tier5_superman_black_dceu_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 8
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_black_legs",
+      "output": "dfheroes:tier5_superman_black_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 8
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_dceu_boots",
+      "output": "dfheroes:tier5_superman_dceu_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_dceu_chest",
+      "output": "dfheroes:tier5_superman_dceu_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 10
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier5_superman_dceu_legs",
+      "output": "dfheroes:tier5_superman_dceu_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 8
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "tier5_thanos_mcu_boots",
+      "output": "dfheroes:tier5_thanos_mcu_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_thanos_mcu_chest",
+      "output": "dfheroes:tier5_thanos_mcu_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 10
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier5_thanos_mcu_helmet",
+      "output": "dfheroes:tier5_thanos_mcu_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_thanos_mcu_legs",
+      "output": "dfheroes:tier5_thanos_mcu_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 8
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "tier5_thor_iw_boots",
+      "output": "dfheroes:tier5_thor_iw_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_thor_iw_chest",
+      "output": "dfheroes:tier5_thor_iw_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 10
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier5_thor_iw_legs",
+      "output": "dfheroes:tier5_thor_iw_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 8
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "tier5_thor_ragnarok_boots",
+      "output": "dfheroes:tier5_thor_ragnarok_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_thor_ragnarok_chest",
+      "output": "dfheroes:tier5_thor_ragnarok_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 10
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 5
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:block_dwarf_star_alloy",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 10
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier5_thor_ragnarok_helmet",
+      "output": "dfheroes:tier5_thor_ragnarok_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 6
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier5_thor_ragnarok_legs",
+      "output": "dfheroes:tier5_thor_ragnarok_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:mv_capacitor",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:block_uru",
+          "amount": 1
+        },
+        {
+          "item": "lucraftcore:plate_uru",
+          "amount": 8
+        },
+        {
+          "item": "minecraft:nether_star",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:ingot_vibranium",
+          "amount": 3
+        }
+      ]
+    }
+  ]
+}

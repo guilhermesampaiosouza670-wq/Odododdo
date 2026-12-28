@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "particle": "dfheroestiers:blocks/tier1_side",
+    "down": "dfheroestiers:blocks/tier1_bottom",
+    "up": "dfheroestiers:blocks/tier1_top",
+    "north": "dfheroestiers:blocks/tier1_front",
+    "south": "dfheroestiers:blocks/tier1_side",
+    "east": "dfheroestiers:blocks/tier1_side",
+    "west": "dfheroestiers:blocks/tier1_side"
+  }
+}

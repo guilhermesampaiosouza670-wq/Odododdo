@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VUV",
+    "NCA",
+    "PMP"
+  ],
+  "key": {
+    "V": {
+      "item": "lucraftcore:ingot_vibranium"
+    },
+    "U": {
+      "item": "lucraftcore:plate_uru"
+    },
+    "N": {
+      "item": "lucraftcore:block_dwarf_star_alloy"
+    },
+    "C": {
+      "item": "dfheroestiers:tier4_fabricator"
+    },
+    "A": {
+      "item": "lucraftcore:advanced_circuit"
+    },
+    "P": {
+      "item": "minecraft:nether_star"
+    },
+    "M": {
+      "item": "lucraftcore:mv_capacitor"
+    }
+  },
+  "result": {
+    "item": "dfheroestiers:tier5_fabricator"
+  }
+}

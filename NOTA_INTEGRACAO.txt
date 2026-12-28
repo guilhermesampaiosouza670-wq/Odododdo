@@ -1,0 +1,5 @@
+ATENCAO: O arquivo DFHeroes enviado e um addon pack LucraftCore, nao um projeto Forge com codigo Java.
+O addon pack suporta dados de suitsets e instructionrecipes, mas nao registra blocos novos nem eventos customizados.
+Por isso este pacote inclui um MOD COMPLEMENTAR Forge 1.12.2 com as cinco bancadas, GUI de clique direito e receitas por tier.
+Nao substitua os JARs originais. O projeto-fonte ainda precisa ser compilado/testado no ambiente Java 8 + Forge 1.12.2.
+O plugin GPT Hub nao estava anexado nesta conversa; nenhuma chamada a ele foi feita.

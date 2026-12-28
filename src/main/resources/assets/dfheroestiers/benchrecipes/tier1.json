@@ -1,0 +1,402 @@
+{
+  "format": "dfheroestiers_station_recipes_v1",
+  "tier": 1,
+  "recipes": [
+    {
+      "source": "im_mark_1_boots",
+      "output": "dfheroes:im_mark_1_boots",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "im_mark_1_chest",
+      "output": "dfheroes:im_mark_1_chest",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:diamond",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_1_helmet",
+      "output": "dfheroes:im_mark_1_helmet",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "im_mark_1_legs",
+      "output": "dfheroes:im_mark_1_legs",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "source": "tier1_arsenal_boots",
+      "output": "dfheroes:tier1_arsenal_boots",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier1_arsenal_chest",
+      "output": "dfheroes:tier1_arsenal_chest",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:diamond",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier1_arsenal_helmet",
+      "output": "dfheroes:tier1_arsenal_helmet",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "tier1_arsenal_legs",
+      "output": "dfheroes:tier1_arsenal_legs",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "source": "tier1_clark_kent_boots",
+      "output": "dfheroes:tier1_clark_kent_boots",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier1_clark_kent_chest",
+      "output": "dfheroes:tier1_clark_kent_chest",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:diamond",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier1_clark_kent_legs",
+      "output": "dfheroes:tier1_clark_kent_legs",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "source": "tier1_nightwing_boots",
+      "output": "dfheroes:tier1_nightwing_boots",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier1_nightwing_chest",
+      "output": "dfheroes:tier1_nightwing_chest",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:diamond",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier1_nightwing_helmet",
+      "output": "dfheroes:tier1_nightwing_helmet",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "source": "tier1_nightwing_legs",
+      "output": "dfheroes:tier1_nightwing_legs",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "source": "tier1_strange_iw_boots",
+      "output": "dfheroes:tier1_strange_iw_boots",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 1
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "source": "tier1_strange_iw_chest",
+      "output": "dfheroes:tier1_strange_iw_chest",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 4
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:diamond",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier1_strange_iw_legs",
+      "output": "dfheroes:tier1_strange_iw_legs",
+      "ingredients": [
+        {
+          "item": "minecraft:iron_block",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:gold_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:redstone_block",
+          "amount": 2
+        },
+        {
+          "item": "minecraft:quartz",
+          "amount": 5
+        }
+      ]
+    }
+  ]
+}

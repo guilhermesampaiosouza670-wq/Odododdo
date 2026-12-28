@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACA",
+    "PTP",
+    "ADA"
+  ],
+  "key": {
+    "A": {
+      "item": "lucraftcore:advanced_circuit"
+    },
+    "C": {
+      "item": "dfheroestiers:tier1_fabricator"
+    },
+    "P": {
+      "item": "lucraftcore:plate_gold_titanium_alloy"
+    },
+    "T": {
+      "item": "lucraftcore:tri_polymer_black"
+    },
+    "D": {
+      "item": "minecraft:diamond_block"
+    }
+  },
+  "result": {
+    "item": "dfheroestiers:tier2_fabricator"
+  }
+}

@@ -1,0 +1,4912 @@
+{
+  "format": "dfheroestiers_station_recipes_v1",
+  "tier": 2,
+  "recipes": [
+    {
+      "source": "im_exo_boots",
+      "output": "dfheroes:im_exo_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_exo_chest",
+      "output": "dfheroes:im_exo_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_exo_helmet",
+      "output": "dfheroes:im_exo_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_exo_legs",
+      "output": "dfheroes:im_exo_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_10_boots",
+      "output": "dfheroes:im_mark_10_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_10_chest",
+      "output": "dfheroes:im_mark_10_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_10_helmet",
+      "output": "dfheroes:im_mark_10_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_10_legs",
+      "output": "dfheroes:im_mark_10_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_11_boots",
+      "output": "dfheroes:im_mark_11_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_11_chest",
+      "output": "dfheroes:im_mark_11_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_11_helmet",
+      "output": "dfheroes:im_mark_11_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_11_legs",
+      "output": "dfheroes:im_mark_11_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_12_boots",
+      "output": "dfheroes:im_mark_12_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_12_chest",
+      "output": "dfheroes:im_mark_12_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_12_helmet",
+      "output": "dfheroes:im_mark_12_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_12_legs",
+      "output": "dfheroes:im_mark_12_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_13_boots",
+      "output": "dfheroes:im_mark_13_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_13_chest",
+      "output": "dfheroes:im_mark_13_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_13_helmet",
+      "output": "dfheroes:im_mark_13_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_13_legs",
+      "output": "dfheroes:im_mark_13_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_14_boots",
+      "output": "dfheroes:im_mark_14_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_14_chest",
+      "output": "dfheroes:im_mark_14_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_14_helmet",
+      "output": "dfheroes:im_mark_14_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_14_legs",
+      "output": "dfheroes:im_mark_14_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_15_boots",
+      "output": "dfheroes:im_mark_15_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_15_chest",
+      "output": "dfheroes:im_mark_15_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_15_helmet",
+      "output": "dfheroes:im_mark_15_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_15_legs",
+      "output": "dfheroes:im_mark_15_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_16_boots",
+      "output": "dfheroes:im_mark_16_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_16_chest",
+      "output": "dfheroes:im_mark_16_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_16_helmet",
+      "output": "dfheroes:im_mark_16_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_16_legs",
+      "output": "dfheroes:im_mark_16_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_17_boots",
+      "output": "dfheroes:im_mark_17_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_17_chest",
+      "output": "dfheroes:im_mark_17_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_17_helmet",
+      "output": "dfheroes:im_mark_17_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_17_legs",
+      "output": "dfheroes:im_mark_17_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_18_boots",
+      "output": "dfheroes:im_mark_18_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_18_chest",
+      "output": "dfheroes:im_mark_18_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_18_helmet",
+      "output": "dfheroes:im_mark_18_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_18_legs",
+      "output": "dfheroes:im_mark_18_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_2_boots",
+      "output": "dfheroes:im_mark_2_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_2_chest",
+      "output": "dfheroes:im_mark_2_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_2_helmet",
+      "output": "dfheroes:im_mark_2_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_2_legs",
+      "output": "dfheroes:im_mark_2_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_30_boots",
+      "output": "dfheroes:im_mark_30_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_30_chest",
+      "output": "dfheroes:im_mark_30_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_30_helmet",
+      "output": "dfheroes:im_mark_30_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_30_legs",
+      "output": "dfheroes:im_mark_30_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_4_boots",
+      "output": "dfheroes:im_mark_4_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_4_chest",
+      "output": "dfheroes:im_mark_4_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_4_helmet",
+      "output": "dfheroes:im_mark_4_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_4_legs",
+      "output": "dfheroes:im_mark_4_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_6_boots",
+      "output": "dfheroes:im_mark_6_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_6_chest",
+      "output": "dfheroes:im_mark_6_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_6_helmet",
+      "output": "dfheroes:im_mark_6_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_6_legs",
+      "output": "dfheroes:im_mark_6_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_7_boots",
+      "output": "dfheroes:im_mark_7_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_7_chest",
+      "output": "dfheroes:im_mark_7_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_7_helmet",
+      "output": "dfheroes:im_mark_7_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_7_legs",
+      "output": "dfheroes:im_mark_7_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_8_boots",
+      "output": "dfheroes:im_mark_8_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_8_chest",
+      "output": "dfheroes:im_mark_8_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_8_helmet",
+      "output": "dfheroes:im_mark_8_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_8_legs",
+      "output": "dfheroes:im_mark_8_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_mark_9_boots",
+      "output": "dfheroes:im_mark_9_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_9_chest",
+      "output": "dfheroes:im_mark_9_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_9_helmet",
+      "output": "dfheroes:im_mark_9_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_mark_9_legs",
+      "output": "dfheroes:im_mark_9_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_10_boots",
+      "output": "dfheroes:im_war_machine_mark_10_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_10_chest",
+      "output": "dfheroes:im_war_machine_mark_10_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_10_helmet",
+      "output": "dfheroes:im_war_machine_mark_10_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_10_legs",
+      "output": "dfheroes:im_war_machine_mark_10_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_11_boots",
+      "output": "dfheroes:im_war_machine_mark_11_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_11_chest",
+      "output": "dfheroes:im_war_machine_mark_11_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_11_helmet",
+      "output": "dfheroes:im_war_machine_mark_11_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_11_legs",
+      "output": "dfheroes:im_war_machine_mark_11_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_12_boots",
+      "output": "dfheroes:im_war_machine_mark_12_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_12_chest",
+      "output": "dfheroes:im_war_machine_mark_12_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_12_helmet",
+      "output": "dfheroes:im_war_machine_mark_12_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_12_legs",
+      "output": "dfheroes:im_war_machine_mark_12_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_13_boots",
+      "output": "dfheroes:im_war_machine_mark_13_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_13_chest",
+      "output": "dfheroes:im_war_machine_mark_13_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_13_helmet",
+      "output": "dfheroes:im_war_machine_mark_13_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_13_legs",
+      "output": "dfheroes:im_war_machine_mark_13_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_14_boots",
+      "output": "dfheroes:im_war_machine_mark_14_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_14_chest",
+      "output": "dfheroes:im_war_machine_mark_14_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_14_helmet",
+      "output": "dfheroes:im_war_machine_mark_14_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_14_legs",
+      "output": "dfheroes:im_war_machine_mark_14_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_15_boots",
+      "output": "dfheroes:im_war_machine_mark_15_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_15_chest",
+      "output": "dfheroes:im_war_machine_mark_15_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_15_helmet",
+      "output": "dfheroes:im_war_machine_mark_15_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_15_legs",
+      "output": "dfheroes:im_war_machine_mark_15_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_16_boots",
+      "output": "dfheroes:im_war_machine_mark_16_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_16_chest",
+      "output": "dfheroes:im_war_machine_mark_16_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_16_helmet",
+      "output": "dfheroes:im_war_machine_mark_16_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_16_legs",
+      "output": "dfheroes:im_war_machine_mark_16_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_17_boots",
+      "output": "dfheroes:im_war_machine_mark_17_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_17_chest",
+      "output": "dfheroes:im_war_machine_mark_17_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_17_helmet",
+      "output": "dfheroes:im_war_machine_mark_17_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_17_legs",
+      "output": "dfheroes:im_war_machine_mark_17_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_1_boots",
+      "output": "dfheroes:im_war_machine_mark_1_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_1_chest",
+      "output": "dfheroes:im_war_machine_mark_1_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_1_helmet",
+      "output": "dfheroes:im_war_machine_mark_1_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_1_legs",
+      "output": "dfheroes:im_war_machine_mark_1_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_2_boots",
+      "output": "dfheroes:im_war_machine_mark_2_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_2_chest",
+      "output": "dfheroes:im_war_machine_mark_2_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_2_helmet",
+      "output": "dfheroes:im_war_machine_mark_2_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_2_legs",
+      "output": "dfheroes:im_war_machine_mark_2_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_3_boots",
+      "output": "dfheroes:im_war_machine_mark_3_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_3_chest",
+      "output": "dfheroes:im_war_machine_mark_3_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_3_helmet",
+      "output": "dfheroes:im_war_machine_mark_3_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_3_legs",
+      "output": "dfheroes:im_war_machine_mark_3_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_4_boots",
+      "output": "dfheroes:im_war_machine_mark_4_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_4_chest",
+      "output": "dfheroes:im_war_machine_mark_4_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_4_helmet",
+      "output": "dfheroes:im_war_machine_mark_4_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_4_legs",
+      "output": "dfheroes:im_war_machine_mark_4_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_5_boots",
+      "output": "dfheroes:im_war_machine_mark_5_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_5_chest",
+      "output": "dfheroes:im_war_machine_mark_5_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_5_helmet",
+      "output": "dfheroes:im_war_machine_mark_5_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_5_legs",
+      "output": "dfheroes:im_war_machine_mark_5_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_6_boots",
+      "output": "dfheroes:im_war_machine_mark_6_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_6_chest",
+      "output": "dfheroes:im_war_machine_mark_6_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_6_helmet",
+      "output": "dfheroes:im_war_machine_mark_6_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_6_legs",
+      "output": "dfheroes:im_war_machine_mark_6_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_7_boots",
+      "output": "dfheroes:im_war_machine_mark_7_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_7_chest",
+      "output": "dfheroes:im_war_machine_mark_7_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_7_helmet",
+      "output": "dfheroes:im_war_machine_mark_7_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_7_legs",
+      "output": "dfheroes:im_war_machine_mark_7_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_8_boots",
+      "output": "dfheroes:im_war_machine_mark_8_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_8_chest",
+      "output": "dfheroes:im_war_machine_mark_8_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_8_helmet",
+      "output": "dfheroes:im_war_machine_mark_8_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "im_war_machine_mark_8_legs",
+      "output": "dfheroes:im_war_machine_mark_8_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_antman_boots",
+      "output": "dfheroes:tier2_antman_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_antman_chest",
+      "output": "dfheroes:tier2_antman_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_antman_helmet",
+      "output": "dfheroes:tier2_antman_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_antman_legs",
+      "output": "dfheroes:tier2_antman_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_cosmic_custom_boots",
+      "output": "dfheroes:tier2_cosmic_custom_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_cosmic_custom_chest",
+      "output": "dfheroes:tier2_cosmic_custom_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_cosmic_custom_legs",
+      "output": "dfheroes:tier2_cosmic_custom_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_deadpool_boots",
+      "output": "dfheroes:tier2_deadpool_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_deadpool_chest",
+      "output": "dfheroes:tier2_deadpool_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_deadpool_helmet",
+      "output": "dfheroes:tier2_deadpool_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_deadpool_legs",
+      "output": "dfheroes:tier2_deadpool_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_deathstroke_jl_boots",
+      "output": "dfheroes:tier2_deathstroke_jl_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_deathstroke_jl_chest",
+      "output": "dfheroes:tier2_deathstroke_jl_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_deathstroke_jl_helmet",
+      "output": "dfheroes:tier2_deathstroke_jl_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_deathstroke_jl_legs",
+      "output": "dfheroes:tier2_deathstroke_jl_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_jay_boots",
+      "output": "dfheroes:tier2_flash_jay_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_jay_chest",
+      "output": "dfheroes:tier2_flash_jay_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_jay_helmet",
+      "output": "dfheroes:tier2_flash_jay_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_jay_legs",
+      "output": "dfheroes:tier2_flash_jay_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_rival_custom_boots",
+      "output": "dfheroes:tier2_flash_rival_custom_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_rival_custom_chest",
+      "output": "dfheroes:tier2_flash_rival_custom_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_rival_custom_helmet",
+      "output": "dfheroes:tier2_flash_rival_custom_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_rival_custom_legs",
+      "output": "dfheroes:tier2_flash_rival_custom_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s4_boots",
+      "output": "dfheroes:tier2_flash_s4_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s4_chest",
+      "output": "dfheroes:tier2_flash_s4_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s4_helmet",
+      "output": "dfheroes:tier2_flash_s4_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s4_legs",
+      "output": "dfheroes:tier2_flash_s4_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s5_boots",
+      "output": "dfheroes:tier2_flash_s5_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s5_chest",
+      "output": "dfheroes:tier2_flash_s5_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s5_helmet",
+      "output": "dfheroes:tier2_flash_s5_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_flash_s5_legs",
+      "output": "dfheroes:tier2_flash_s5_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_future_flash_boots",
+      "output": "dfheroes:tier2_future_flash_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_future_flash_chest",
+      "output": "dfheroes:tier2_future_flash_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_future_flash_helmet",
+      "output": "dfheroes:tier2_future_flash_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_future_flash_legs",
+      "output": "dfheroes:tier2_future_flash_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_godspeed_boots",
+      "output": "dfheroes:tier2_godspeed_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_godspeed_chest",
+      "output": "dfheroes:tier2_godspeed_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_godspeed_helmet",
+      "output": "dfheroes:tier2_godspeed_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_godspeed_legs",
+      "output": "dfheroes:tier2_godspeed_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_hulk_armor_chest",
+      "output": "dfheroes:tier2_hulk_armor_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_hulk_armor_helmet",
+      "output": "dfheroes:tier2_hulk_armor_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_prowler_boots",
+      "output": "dfheroes:tier2_prowler_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_prowler_chest",
+      "output": "dfheroes:tier2_prowler_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_prowler_helmet",
+      "output": "dfheroes:tier2_prowler_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_prowler_legs",
+      "output": "dfheroes:tier2_prowler_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_quantum_suit_suit",
+      "output": "dfheroes:tier2_quantum_suit_suit",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_quicksilver_mcu_boots",
+      "output": "dfheroes:tier2_quicksilver_mcu_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_quicksilver_mcu_chest",
+      "output": "dfheroes:tier2_quicksilver_mcu_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_quicksilver_mcu_legs",
+      "output": "dfheroes:tier2_quicksilver_mcu_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_ronin_endgame_boots",
+      "output": "dfheroes:tier2_ronin_endgame_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_ronin_endgame_chest",
+      "output": "dfheroes:tier2_ronin_endgame_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_ronin_endgame_helmet",
+      "output": "dfheroes:tier2_ronin_endgame_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_ronin_endgame_legs",
+      "output": "dfheroes:tier2_ronin_endgame_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_blue_boots",
+      "output": "dfheroes:tier2_spiderman_blue_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_blue_chest",
+      "output": "dfheroes:tier2_spiderman_blue_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_blue_helmet",
+      "output": "dfheroes:tier2_spiderman_blue_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_blue_legs",
+      "output": "dfheroes:tier2_spiderman_blue_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_boots",
+      "output": "dfheroes:tier2_spiderman_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_chest",
+      "output": "dfheroes:tier2_spiderman_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ffh_boots",
+      "output": "dfheroes:tier2_spiderman_ffh_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ffh_chest",
+      "output": "dfheroes:tier2_spiderman_ffh_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ffh_helmet",
+      "output": "dfheroes:tier2_spiderman_ffh_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ffh_legs",
+      "output": "dfheroes:tier2_spiderman_ffh_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_helmet",
+      "output": "dfheroes:tier2_spiderman_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_legs",
+      "output": "dfheroes:tier2_spiderman_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ps4_boots",
+      "output": "dfheroes:tier2_spiderman_ps4_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ps4_chest",
+      "output": "dfheroes:tier2_spiderman_ps4_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ps4_helmet",
+      "output": "dfheroes:tier2_spiderman_ps4_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_spiderman_ps4_legs",
+      "output": "dfheroes:tier2_spiderman_ps4_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_star_lord_boots",
+      "output": "dfheroes:tier2_star_lord_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_star_lord_chest",
+      "output": "dfheroes:tier2_star_lord_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_star_lord_helmet",
+      "output": "dfheroes:tier2_star_lord_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_star_lord_legs",
+      "output": "dfheroes:tier2_star_lord_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_vulture_mcu_boots",
+      "output": "dfheroes:tier2_vulture_mcu_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_vulture_mcu_chest",
+      "output": "dfheroes:tier2_vulture_mcu_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_vulture_mcu_helmet",
+      "output": "dfheroes:tier2_vulture_mcu_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_vulture_mcu_legs",
+      "output": "dfheroes:tier2_vulture_mcu_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "source": "tier2_wolverine_boots",
+      "output": "dfheroes:tier2_wolverine_boots",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_wolverine_chest",
+      "output": "dfheroes:tier2_wolverine_chest",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 8
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 3
+        },
+        {
+          "item": "minecraft:diamond_block",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_wolverine_helmet",
+      "output": "dfheroes:tier2_wolverine_helmet",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 4
+        },
+        {
+          "item": "lucraftcore:tri_polymer_red",
+          "amount": 2
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "source": "tier2_wolverine_legs",
+      "output": "dfheroes:tier2_wolverine_legs",
+      "ingredients": [
+        {
+          "item": "lucraftcore:advanced_circuit",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:tri_polymer_black",
+          "amount": 6
+        },
+        {
+          "item": "lucraftcore:tri_polymer_blue",
+          "amount": 3
+        },
+        {
+          "item": "lucraftcore:plate_gold_titanium_alloy",
+          "amount": 2
+        }
+      ]
+    }
+  ]
+}

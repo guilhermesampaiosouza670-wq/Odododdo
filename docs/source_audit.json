@@ -1,0 +1,174 @@
+{
+  "source_archive": "DFHeroes_2.5.2_LOCALIZACAO_E_AUDITORIA_CORRIGIDA.zip",
+  "catalog_entries": 137,
+  "instructionrecipes_total": 493,
+  "recipes_by_tier": {
+    "1": 18,
+    "2": 213,
+    "3": 173,
+    "4": 64,
+    "5": 25
+  },
+  "unmapped_recipes": [],
+  "station_crafting_progression": {
+    "1": {
+      "pattern": [
+        "IGI",
+        "RCR",
+        "IDI"
+      ],
+      "key": {
+        "I": {
+          "item": "minecraft:iron_block"
+        },
+        "G": {
+          "item": "minecraft:gold_block"
+        },
+        "R": {
+          "item": "minecraft:redstone_block"
+        },
+        "C": {
+          "item": "minecraft:crafting_table"
+        },
+        "D": {
+          "item": "minecraft:diamond"
+        }
+      },
+      "result": {
+        "item": "dfheroestiers:tier1_fabricator"
+      },
+      "note": "Bancada inicial: estrutura industrial com ferro, ouro, redstone e diamante."
+    },
+    "2": {
+      "pattern": [
+        "ACA",
+        "PTP",
+        "ADA"
+      ],
+      "key": {
+        "A": {
+          "item": "lucraftcore:advanced_circuit"
+        },
+        "C": {
+          "item": "dfheroestiers:tier1_fabricator"
+        },
+        "P": {
+          "item": "lucraftcore:plate_gold_titanium_alloy"
+        },
+        "T": {
+          "item": "lucraftcore:tri_polymer_black"
+        },
+        "D": {
+          "item": "minecraft:diamond_block"
+        }
+      },
+      "result": {
+        "item": "dfheroestiers:tier2_fabricator"
+      },
+      "note": "Bancada avançada: exige a bancada Tier I, circuitos, polímero e placas de liga."
+    },
+    "3": {
+      "pattern": [
+        "AVA",
+        "MCM",
+        "NPN"
+      ],
+      "key": {
+        "A": {
+          "item": "lucraftcore:advanced_circuit"
+        },
+        "V": {
+          "item": "lucraftcore:ingot_vibranium"
+        },
+        "M": {
+          "item": "lucraftcore:mv_capacitor"
+        },
+        "C": {
+          "item": "dfheroestiers:tier2_fabricator"
+        },
+        "N": {
+          "item": "lucraftcore:plate_vibranium"
+        },
+        "P": {
+          "item": "minecraft:nether_star"
+        }
+      },
+      "result": {
+        "item": "dfheroestiers:tier3_fabricator"
+      },
+      "note": "Bancada de elite: exige vibranium, capacitores e uma estrela do Nether."
+    },
+    "4": {
+      "pattern": [
+        "UCU",
+        "AMA",
+        "NPN"
+      ],
+      "key": {
+        "U": {
+          "item": "lucraftcore:plate_uru"
+        },
+        "C": {
+          "item": "dfheroestiers:tier3_fabricator"
+        },
+        "A": {
+          "item": "lucraftcore:advanced_circuit"
+        },
+        "M": {
+          "item": "lucraftcore:mv_capacitor"
+        },
+        "N": {
+          "item": "lucraftcore:block_dwarf_star_alloy"
+        },
+        "P": {
+          "item": "minecraft:nether_star"
+        }
+      },
+      "result": {
+        "item": "dfheroestiers:tier4_fabricator"
+      },
+      "note": "Bancada suprema: exige uru, liga de estrela anã, capacitores e estrelas do Nether."
+    },
+    "5": {
+      "pattern": [
+        "VUV",
+        "NCA",
+        "PMP"
+      ],
+      "key": {
+        "V": {
+          "item": "lucraftcore:ingot_vibranium"
+        },
+        "U": {
+          "item": "lucraftcore:plate_uru"
+        },
+        "N": {
+          "item": "lucraftcore:block_dwarf_star_alloy"
+        },
+        "C": {
+          "item": "dfheroestiers:tier4_fabricator"
+        },
+        "A": {
+          "item": "lucraftcore:advanced_circuit"
+        },
+        "P": {
+          "item": "minecraft:nether_star"
+        },
+        "M": {
+          "item": "lucraftcore:mv_capacitor"
+        }
+      },
+      "result": {
+        "item": "dfheroestiers:tier5_fabricator"
+      },
+      "note": "Bancada cósmica: última etapa, com vibranium, uru, liga de estrela anã e várias estrelas do Nether."
+    }
+  },
+  "assets": {
+    "block_textures": 20,
+    "gui_textures": 5,
+    "blockstates": 5,
+    "block_models": 5,
+    "item_models": 5
+  }
+}

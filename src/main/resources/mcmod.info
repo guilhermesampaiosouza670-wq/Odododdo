@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "dfheroestiers",
+    "name": "DFHeroes Tier Stations",
+    "description": "Five progressive fabrication stations for DFHeroes armor tiers.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "dependencies": ["lucraftcore"]
+  }
+]
