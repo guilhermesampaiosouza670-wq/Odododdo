@@ -15,8 +15,6 @@ version = '1.0.0'
 group = 'com.dfheroes.tierstations'
 archivesBaseName = 'DFHeroesTierStations'
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(8)
-
 sourceCompatibility = targetCompatibility = '1.8'
 
 compileJava {
