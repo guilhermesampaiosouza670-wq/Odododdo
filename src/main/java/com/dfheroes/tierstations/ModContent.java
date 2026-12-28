@@ -30,7 +30,7 @@ public final class ModContent {
         for (BlockTierStation block : STATIONS) {
             ItemBlock item = new ItemBlock(block);
             item.setRegistryName(block.getRegistryName());
-            item.setUnlocalizedName(block.getUnlocalizedName());
+            item.setTranslationKey(DFHeroesTierStations.MODID + ".tier" + block.getTier() + "_fabricator");
             event.getRegistry().register(item);
         }
     }
